@@ -1,0 +1,38 @@
+# Environment secrets
+.env
+.env.*
+.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Django runtime output
+staticfiles/
+media/
+*.log
+*.sqlite3
+*.sqlite3-journal
+/kyc/
+
+# Node dependencies (Cashfree browser SDK tooling)
+node_modules/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+
+node_modules/
+.env
+.env.*
+.env.example
+dist/
+build/
